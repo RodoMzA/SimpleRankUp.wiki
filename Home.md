@@ -1,1 +1,3 @@
-Welcome to the SimpleRankUp wiki!
+¡Bienvenido a la wiki oficial de SimpleRankUp! Aquí encontrarás toda la información necesaria para instalar, configurar y usar este plugin de rangos para tu servidor de Minecraft.
+
+SimpleRankUp es un plugin diseñado para servidores de Minecraft (Spigot/Paper y forks compatibles) que permite crear un sistema de progresión basado en rangos. Los jugadores pueden ascender a través de diferentes rangos cumpliendo una variedad de requisitos configurables, como tiempo de juego, dinero, estadísticas, permisos, ¡y más! Todo gestionado a través de una interfaz gráfica (GUI) intuitiva y personalizable.
